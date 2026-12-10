@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Página em homenagem ao Professor Padova" />
+  <title>Professor Padova</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Barra de progresso de leitura -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Fundo decorativo -->
+  <div class="bg-glow"></div>
+
+  <header class="nav" id="nav">
+    <a href="#inicio" class="logo">PADOVA<span>.edu</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#sobre">Sobre</a>
+      <a href="#areas">Áreas</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato" class="btn-nav">Contato</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <canvas id="rain" aria-hidden="true"></canvas>
+    <div class="hero-content">
+      <p class="eyebrow reveal">Homenagem dos alunos</p>
+      <h1 class="reveal">Professor <span class="accent">Padova</span></h1>
+      <h2 class="reveal">Ensinar é <span class="gradient-text">transformar</span></h2>
+      <p class="hero-desc reveal">
+        Uma página feita com carinho pelos alunos para celebrar a dedicação,
+        a paciência e o jeito único de ensinar do nosso professor.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#sobre" class="btn btn-primary">Conheça o professor</a>
+        <a href="#depoimentos" class="btn btn-ghost">Ver depoimentos</a>
+      </div>
+    </div>
+    <a href="#sobre" class="scroll-hint" aria-label="Descer">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <div class="container">
+      <p class="section-tag reveal">01 — Sobre</p>
+      <h2 class="section-title reveal">Quem é o Professor Padova</h2>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <!-- EDITE AQUI: troque pelo texto real de apresentação do professor -->
+          <p>
+            O <strong>Professor Padova</strong> é daquelas pessoas que marcam a
+            vida de quem passa pela sua sala. Com paciência e dedicação, ele
+            transforma assuntos difíceis em algo que a gente realmente entende.
+          </p>
+          <p>
+            Sempre disposto a explicar mais de uma vez, a incentivar os alunos
+            a ir além e a mostrar que tecnologia também é criatividade. Esta
+            página é o nosso jeito de dizer obrigado.
+          </p>
+          <ul class="facts">
+            <li><span>🎓</span> Professor de Tecnologia e Informática</li>
+            <li><span>💡</span> Incentiva projetos e prática de verdade</li>
+            <li><span>🤝</span> Sempre disponível para os alunos</li>
+          </ul>
+        </div>
+
+        <div class="about-cards">
+          <!-- EDITE AQUI: ajuste os números e textos -->
+          <div class="stat-card reveal">
+            <strong data-count="15">0</strong>
+            <span>Anos ensinando</span>
+          </div>
+          <div class="stat-card reveal">
+            <strong data-count="100">0</strong>
+            <span>Alunos inspirados</span>
+          </div>
+          <div class="stat-card reveal">
+            <strong data-count="100">0</strong>
+            <span>% dedicação</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÁREAS / DISCIPLINAS -->
+  <section class="section alt" id="areas">
+    <div class="container">
+      <p class="section-tag reveal">02 — Áreas</p>
+      <h2 class="section-title reveal">O que ele ensina</h2>
+
+      <!-- EDITE AQUI: troque as matérias e descrições -->
+      <div class="projects-grid">
+        <article class="project reveal">
+          <div class="project-top">
+            <span class="project-icon">💻</span>
+            <span class="project-badge">Aulas</span>
+          </div>
+          <h3>Programação</h3>
+          <p>Do primeiro "Olá, mundo" aos projetos mais completos — sempre com prática e paciência.</p>
+          <div class="project-links"><span>Lógica</span><span>Código</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-top">
+            <span class="project-icon">🖥️</span>
+            <span class="project-badge">Aulas</span>
+          </div>
+          <h3>Hardware &amp; Sistemas</h3>
+          <p>Explica como o computador funciona por dentro e por que entender a base faz diferença.</p>
+          <div class="project-links"><span>Manutenção</span><span>Windows</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-top">
+            <span class="project-icon">🌐</span>
+            <span class="project-badge">Aulas</span>
+          </div>
+          <h3>Redes &amp; Internet</h3>
+          <p>Mostra como tudo se conecta e transforma conceitos complicados em algo simples de visualizar.</p>
+          <div class="project-links"><span>Redes</span><span>Web</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-top">
+            <span class="project-icon">🚀</span>
+            <span class="project-badge">Projetos</span>
+          </div>
+          <h3>Projetos e Prática</h3>
+          <p>Incentiva a turma a tirar as ideias do papel e construir coisas que funcionam de verdade.</p>
+          <div class="project-links"><span>Criatividade</span><span>Equipe</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="section" id="depoimentos">
+    <div class="container">
+      <p class="section-tag reveal">03 — Depoimentos</p>
+      <h2 class="section-title reveal">O que os alunos dizem</h2>
+
+      <!-- EDITE AQUI: coloque depoimentos reais dos alunos -->
+      <div class="quotes-grid">
+        <blockquote class="quote reveal">
+          <p>“Um professor que faz a gente acreditar que consegue. As aulas dele são as melhores.”</p>
+          <footer>— Aluno(a) da turma</footer>
+        </blockquote>
+        <blockquote class="quote reveal">
+          <p>“Paciente, engraçado e explica de um jeito que finalmente faz sentido.”</p>
+          <footer>— Aluno(a) da turma</footer>
+        </blockquote>
+        <blockquote class="quote reveal">
+          <p>“Aprendi mais com ele do que em qualquer outro lugar. Valeu, professor!”</p>
+          <footer>— Aluno(a) da turma</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section alt" id="contato">
+    <div class="container center">
+      <p class="section-tag reveal">04 — Contato</p>
+      <h2 class="section-title reveal">Mande um recado</h2>
+      <p class="contact-desc reveal">
+        Quer agradecer, tirar uma dúvida ou só trocar uma ideia com o professor?
+      </p>
+      <!-- EDITE AQUI: coloque o e-mail real -->
+      <div class="contact-links reveal">
+        <a class="btn btn-primary" href="mailto:professor@exemplo.com">✉️ E-mail</a>
+        <a class="btn btn-ghost" href="#inicio">Voltar ao topo</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Página feita com carinho pelos alunos — <span id="year"></span></p>
+    <p class="footer-sub">HTML · CSS · JavaScript</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
